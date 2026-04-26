@@ -1,19 +1,25 @@
 <resources>
-    <string name="app_name" translatable="false">MultiQuiz Pro</string>
-    <string name="question">Question</string>
-    <string name="check">Check</string>
-    <string name="correct">Very good!</string>
-    <string name="incorrect">Incorrect...</string>
+    <string name="app_name" translatable="false">English Vocabulary Kids</string>
     <string name="next">Next</string>
     <string name="finish">Finish</string>
     <string name="prev">Previous</string>
     <string name="results">Results</string>
     <string name="start_over">Start Over</string>
-
-    <array name="all_questions">
-        <item>What is the capital of Bhutan?;Ouagadougou;Phnom Penh;*Thimphu;Zgighiti</item>
-        <item>Pregunta 2;a;*b;c;d</item>
-        <item>XXXXXXXXXXXXXXXXXXXXX;asdfg;qwerty;1234567;........</item>
-    </array>
-
+    <string name="config_title">Vocabulary (comma separated)</string>
+    <string name="input_hint">Example: apple, dog, house, water</string>
+    <string name="generate_exercises">Generate</string>
+    <string name="exercise_image_to_word">Choose the correct word for this image.</string>
+    <string name="exercise_scrambled">Unscramble this word: %1$s</string>
+    <string name="exercise_true_false">True or false: this image is "%1$s".</string>
+    <string name="hint_image">Observe the picture and choose the correctly written word.</string>
+    <string name="hint_scrambled">Read the image and find the right spelling.</string>
+    <string name="hint_true_false">Decide if the written word matches the image.</string>
+    <string name="true_word">True</string>
+    <string name="false_word">False</string>
+    <string name="progress">Exercise %1$d/%2$d</string>
+    <string name="results_message">Correct: %1$d\nIncorrect: %2$d\nUnanswered: %3$d</string>
+    <string name="input_error_title">Need more words</string>
+    <string name="input_error_body">Please enter at least 2 words separated by commas.</string>
+    <string name="default_words">apple, banana, cat, dog, house, water</string>
+    <string name="image_description">Vocabulary image</string>
 </resources>

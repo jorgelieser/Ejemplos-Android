@@ -1,12 +1,25 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="check">Comprueba</string>
-    <string name="question">Pregunta</string>
-    <string name="correct">Muy bien!</string>
-    <string name="incorrect">Incorrecto...</string>
+    <string name="app_name" translatable="false">Vocabulario Inglés Niños</string>
     <string name="next">Siguiente</string>
-    <string name="finish">Acaba</string>
+    <string name="finish">Terminar</string>
     <string name="prev">Anterior</string>
     <string name="results">Resultados</string>
-    <string name="start_over">Volver a Empezar</string>
+    <string name="start_over">Reiniciar</string>
+    <string name="config_title">Vocabulario (separado por comas)</string>
+    <string name="input_hint">Ejemplo: apple, dog, house, water</string>
+    <string name="generate_exercises">Generar</string>
+    <string name="exercise_image_to_word">Elige la palabra correcta para esta imagen.</string>
+    <string name="exercise_scrambled">Ordena esta palabra: %1$s</string>
+    <string name="exercise_true_false">Verdadero o falso: esta imagen es "%1$s".</string>
+    <string name="hint_image">Observa la imagen y selecciona la palabra bien escrita.</string>
+    <string name="hint_scrambled">Mira la imagen y elige la escritura correcta.</string>
+    <string name="hint_true_false">Decide si la palabra coincide con la imagen.</string>
+    <string name="true_word">Verdadero</string>
+    <string name="false_word">Falso</string>
+    <string name="progress">Ejercicio %1$d/%2$d</string>
+    <string name="results_message">Correctas: %1$d\nIncorrectas: %2$d\nSin responder: %3$d</string>
+    <string name="input_error_title">Faltan palabras</string>
+    <string name="input_error_body">Introduce al menos 2 palabras separadas por comas.</string>
+    <string name="default_words">apple, banana, cat, dog, house, water</string>
+    <string name="image_description">Imagen de vocabulario</string>
 </resources>
