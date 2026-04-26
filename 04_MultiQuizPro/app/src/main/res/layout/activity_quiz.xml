@@ -1,100 +1,135 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/activity_quiz"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:paddingBottom="@dimen/activity_vertical_margin"
-    android:paddingLeft="@dimen/activity_horizontal_margin"
-    android:paddingRight="@dimen/activity_horizontal_margin"
-    android:paddingTop="@dimen/activity_vertical_margin"
+    android:padding="16dp"
     tools:context="info.pauek.quiz.QuizActivity">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/question"
-        android:id="@+id/label_question" />
-
-    <TextView
-        android:text="TextView"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:id="@+id/text_question"
-        android:textSize="18sp"
-        android:textColor="?android:attr/textColorPrimary"
-        android:layout_marginTop="8dp"
-        android:layout_below="@+id/label_question"
-        android:layout_alignParentLeft="true"
-        android:layout_alignParentStart="true"
-        android:layout_alignParentRight="true"
-        android:layout_alignParentEnd="true" />
-
-    <View
-        android:id="@+id/ruler"
-        android:layout_below="@id/text_question"
-        android:layout_marginTop="10dp"
-        android:background="#813e3e3e"
-        android:layout_height="1dp"
+    <LinearLayout
         android:layout_width="match_parent"
-        />
-
-    <RadioGroup
-        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_below="@+id/ruler"
-        android:layout_alignParentLeft="true"
-        android:layout_alignParentStart="true"
-        android:layout_alignParentRight="true"
-        android:layout_alignParentEnd="true"
-        android:layout_marginTop="10dp"
-        android:id="@+id/answer_group">
+        android:orientation="vertical">
 
-        <RadioButton
-            android:text="RadioButton"
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/config_title"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/input_words"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/input_hint"
+            android:inputType="text"
+            android:minHeight="48dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/btn_generate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/generate_exercises" />
+
+            <Button
+                android:id="@+id/btn_restart"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/start_over" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/text_progress"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:id="@+id/answer1"
-            android:layout_weight="1" />
+            android:layout_marginTop="16dp"
+            android:textStyle="bold"
+            tools:text="Exercise 1/12" />
 
-        <RadioButton
-            android:text="RadioButton"
-            android:layout_width="wrap_content"
+        <TextView
+            android:id="@+id/text_question"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:id="@+id/answer2"
-            android:layout_weight="1" />
+            android:layout_marginTop="8dp"
+            android:textSize="18sp"
+            tools:text="Select the correct word for this image." />
 
-        <RadioButton
-            android:text="RadioButton"
-            android:layout_width="wrap_content"
+        <ImageView
+            android:id="@+id/image_word"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:contentDescription="@string/image_description"
+            android:src="@android:drawable/ic_menu_gallery" />
+
+        <TextView
+            android:id="@+id/text_hint"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:id="@+id/answer3"
-            android:layout_weight="1" />
+            android:layout_marginTop="8dp"
+            android:textColor="#666"
+            tools:text="Tip" />
 
-        <RadioButton
-            android:text="RadioButton"
-            android:layout_width="wrap_content"
+        <RadioGroup
+            android:id="@+id/answer_group"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:id="@+id/answer4"
-            android:layout_weight="1" />
-    </RadioGroup>
+            android:layout_marginTop="8dp">
 
-    <Button
-        android:text="@string/next"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_alignParentBottom="true"
-        android:layout_alignParentRight="true"
-        android:layout_alignParentEnd="true"
-        android:id="@+id/btn_check" />
+            <RadioButton
+                android:id="@+id/answer1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Option 1" />
 
-    <Button
-        android:text="@string/prev"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_alignParentBottom="true"
-        android:layout_alignParentLeft="true"
-        android:layout_alignParentStart="true"
-        android:id="@+id/btn_prev" />
+            <RadioButton
+                android:id="@+id/answer2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Option 2" />
 
-</RelativeLayout>
+            <RadioButton
+                android:id="@+id/answer3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Option 3" />
+
+            <RadioButton
+                android:id="@+id/answer4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Option 4" />
+        </RadioGroup>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_prev"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/prev" />
+
+            <Button
+                android:id="@+id/btn_next"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/next" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
